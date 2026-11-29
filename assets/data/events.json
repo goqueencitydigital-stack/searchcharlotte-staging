@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-11-28",
-   "2027-04-27"
+   "2026-11-29",
+   "2027-04-28"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,9 +46,9 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-11-28T17:50:55Z",
+  "updated": "2026-11-29T18:21:55Z",
   "feeds": {
-   "curated": 41,
+   "curated": 40,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
@@ -137,28 +137,6 @@
    "source_name": "Mint Museum",
    "verified_on": "2026-10-28",
    "description": "Exhibition at Mint Museum Uptown.",
-   "dates_approximate": false,
-   "date_text": null,
-   "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "grinch-in-concert-2026",
-   "title": "Dr. Seuss' How the Grinch Stole Christmas in Concert",
-   "category": "holiday",
-   "start": "2026-11-27",
-   "end": "2026-11-28",
-   "time": "Nov 27 7:30 PM; Nov 28 3:00 PM",
-   "venue": "Ovens Auditorium",
-   "address": "2700 E Independence Blvd, Charlotte, NC 28205",
-   "lat": 35.203854,
-   "lng": -80.794267,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://www.charlottesymphony.org/holidays-9cq5",
-   "source_name": "Charlotte Symphony",
-   "verified_on": "2026-10-28",
-   "description": "Film screening with live orchestra.",
    "dates_approximate": false,
    "date_text": null,
    "recurring": null,
