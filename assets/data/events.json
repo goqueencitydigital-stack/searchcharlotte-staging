@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-11-29",
-   "2027-04-28"
+   "2026-11-30",
+   "2027-04-29"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,36 +46,14 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-11-29T18:21:55Z",
+  "updated": "2026-11-30T22:58:30Z",
   "feeds": {
-   "curated": 40,
+   "curated": 39,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
  },
  "events": [
-  {
-   "id": "beautiful-noise-2026",
-   "title": "A Beautiful Noise (Broadway at Blumenthal)",
-   "category": "theater",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "time": "See venue for showtimes",
-   "venue": "Belk Theater, Blumenthal Arts Center",
-   "address": "130 N Tryon St, Charlotte, NC 28202",
-   "lat": 35.227394,
-   "lng": -80.841652,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://www.blumenthalarts.org/news/detail/blumenthal-arts-welcomes-broadways-biggest-hits-for-2026-27-season",
-   "source_name": "Blumenthal Arts",
-   "verified_on": "2026-10-28",
-   "description": "Touring Broadway production over Thanksgiving weekend.",
-   "dates_approximate": false,
-   "date_text": null,
-   "recurring": null,
-   "feed": "curated"
-  },
   {
    "id": "mint-leiber-2026",
    "title": "Brilliant by Design: The Handbags of Judith Leiber",
