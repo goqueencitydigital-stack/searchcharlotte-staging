@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-11-30",
-   "2027-04-29"
+   "2026-12-02",
+   "2027-05-01"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,9 +46,9 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-11-30T22:58:30Z",
+  "updated": "2026-12-02T07:21:52Z",
   "feeds": {
-   "curated": 39,
+   "curated": 38,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
@@ -96,6 +96,28 @@
    "dates_approximate": false,
    "date_text": "Open Wednesday–Sunday year-round",
    "recurring": "Wed–Sun",
+   "feed": "curated"
+  },
+  {
+   "id": "mcadenville-lights-2026",
+   "title": "Christmas Town USA light display",
+   "category": "holiday",
+   "start": "2026-12-01",
+   "end": "2026-12-26",
+   "time": "5:30–10:00 PM nightly",
+   "venue": "Downtown McAdenville",
+   "address": "Main St, McAdenville, NC 28101",
+   "lat": 35.258782,
+   "lng": -81.077188,
+   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
+   "coord_precision": "venue",
+   "url": "https://townofmcadenville.org/visitors/christmas-town-usa/",
+   "source_name": "Town of McAdenville",
+   "verified_on": "2026-10-28",
+   "description": "McAdenville's annual holiday lights across the town's downtown area.",
+   "dates_approximate": false,
+   "date_text": null,
+   "recurring": null,
    "feed": "curated"
   },
   {
@@ -271,50 +293,6 @@
    "description": "Exhibition on view now through Jan 22, 2027.",
    "dates_approximate": false,
    "date_text": "On view now through January 22, 2027",
-   "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "mcadenville-lights-2026",
-   "title": "Christmas Town USA light display",
-   "category": "holiday",
-   "start": "2026-12-01",
-   "end": "2026-12-26",
-   "time": "5:30–10:00 PM nightly",
-   "venue": "Downtown McAdenville",
-   "address": "Main St, McAdenville, NC 28101",
-   "lat": 35.258782,
-   "lng": -81.077188,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://townofmcadenville.org/visitors/christmas-town-usa/",
-   "source_name": "Town of McAdenville",
-   "verified_on": "2026-10-28",
-   "description": "McAdenville's annual holiday lights across the town's downtown area.",
-   "dates_approximate": false,
-   "date_text": null,
-   "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "mcadenville-tree-lighting-2026",
-   "title": "McAdenville Tree Lighting Ceremony",
-   "category": "holiday",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "time": "5:30 PM",
-   "venue": "Downtown McAdenville",
-   "address": "Main St, McAdenville, NC 28101",
-   "lat": 35.258782,
-   "lng": -81.077188,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://townofmcadenville.org/visitors/christmas-town-usa/",
-   "source_name": "Town of McAdenville",
-   "verified_on": "2026-10-28",
-   "description": "Opening-night tree lighting at Dynamo 31, 102 Main St.",
-   "dates_approximate": false,
-   "date_text": null,
    "recurring": null,
    "feed": "curated"
   },
