@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-12-05",
-   "2027-05-04"
+   "2026-12-06",
+   "2027-05-05"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,9 +46,9 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-12-05T18:29:38Z",
+  "updated": "2026-12-06T18:21:45Z",
   "feeds": {
-   "curated": 38,
+   "curated": 37,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
@@ -209,6 +209,28 @@
    "feed": "curated"
   },
   {
+   "id": "mfm-winter-2026",
+   "title": "Matthews Community Farmers Market: winter season",
+   "category": "markets",
+   "start": "2026-12-05",
+   "end": "2027-02-27",
+   "time": "Saturdays 9–11 AM",
+   "venue": "Matthews Community Farmers Market",
+   "address": "188 N Trade St, Matthews, NC 28105",
+   "lat": 35.116049,
+   "lng": -80.721763,
+   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
+   "coord_precision": "venue",
+   "url": "https://www.matthewsfarmersmarket.com/",
+   "source_name": "Matthews Community Farmers Market",
+   "verified_on": "2026-10-28",
+   "description": "Winter Saturday hours run from Dec 5 into March 2027. Closed Saturday, Dec 26.",
+   "dates_approximate": false,
+   "date_text": "Saturdays, December 5, 2026 into March 2027",
+   "recurring": "Saturdays",
+   "feed": "curated"
+  },
+  {
    "id": "gantt-repossessions",
    "title": "Repossessions",
    "category": "arts",
@@ -338,50 +360,6 @@
    "dates_approximate": false,
    "date_text": "On view now through January 22, 2027",
    "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "acc-championship-2026",
-   "title": "2026 ACC Football Championship Game",
-   "category": "sports",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "Noon ET",
-   "venue": "Bank of America Stadium",
-   "address": "800 S Mint St, Charlotte, NC 28202",
-   "lat": 35.225774,
-   "lng": -80.852828,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://theacc.com/news/2026/5/27/acc-sets-stage-for-2026-football-season-with-early-tv-kickoff-announcements.aspx",
-   "source_name": "Atlantic Coast Conference",
-   "verified_on": "2026-10-28",
-   "description": "Conference title game at Bank of America Stadium.",
-   "dates_approximate": false,
-   "date_text": null,
-   "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "mfm-winter-2026",
-   "title": "Matthews Community Farmers Market: winter season",
-   "category": "markets",
-   "start": "2026-12-05",
-   "end": "2027-02-27",
-   "time": "Saturdays 9–11 AM",
-   "venue": "Matthews Community Farmers Market",
-   "address": "188 N Trade St, Matthews, NC 28105",
-   "lat": 35.116049,
-   "lng": -80.721763,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://www.matthewsfarmersmarket.com/",
-   "source_name": "Matthews Community Farmers Market",
-   "verified_on": "2026-10-28",
-   "description": "Winter Saturday hours run from Dec 5 into March 2027. Closed Saturday, Dec 26.",
-   "dates_approximate": false,
-   "date_text": "Saturdays, December 5, 2026 into March 2027",
-   "recurring": "Saturdays",
    "feed": "curated"
   },
   {
