@@ -199,7 +199,7 @@ legend{font-size:12px;font-weight:600;margin-bottom:6px;padding:0}
 .sp-av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;flex:none}
 .sp-members{display:flex;gap:6px;flex-wrap:wrap}
 .sp-mem{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 12px 3px 3px;font-size:13px;font-weight:600}
-.sp-mem[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.sp-mem[aria-pressed="true"]{border-color:var(--cabernet);box-shadow:0 0 0 1px var(--cabernet)}
 .sp-mem small{font-weight:500;color:var(--muted);font-size:11px}
 .sp-homes{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
 .sp-home{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
@@ -211,7 +211,7 @@ legend{font-size:12px;font-weight:600;margin-bottom:6px;padding:0}
 .sp-home .facts{font-size:12.5px;color:var(--muted)}
 .sp-react{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .sp-react button{border:1px solid var(--line);background:#fff;border-radius:10px;height:36px;font-size:12.5px;font-weight:600}
-.sp-react button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sp-react button[aria-pressed="true"]{background:var(--cabernet);color:#fff;border-color:var(--cabernet)}
 .sp-tally{display:flex;gap:6px;flex-wrap:wrap;font-size:12px}
 .sp-tally span{background:var(--cream);border-radius:999px;padding:2px 9px}
 .sp-com{display:grid;gap:6px;max-height:180px;overflow:auto}

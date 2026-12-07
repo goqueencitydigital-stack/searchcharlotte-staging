@@ -1,6 +1,6 @@
 /* Property X-Ray + True Cost to Own + shared intel components. Prefixes: xr- (X-Ray), ix- (intel). */
 .pd-actions{flex-wrap:wrap}
-.ix-toggle[aria-pressed="true"]{background:var(--ink);color:#fff}
+.ix-toggle[aria-pressed="true"]{background:var(--cabernet);color:#fff}
 .xr-sig{background:#F6EBD5!important}
 .ix-match{margin-top:24px}
 .xr{margin-top:34px}
@@ -11,7 +11,7 @@
 .xr-tabs::-webkit-scrollbar{display:none}
 .xr-tabs [role=tab]{flex:1 0 auto;border:0;background:none;height:38px;padding:0 16px;border-radius:999px;font-size:13.5px;font-weight:600;color:var(--ink-2);transition:background .2s,color .2s}
 .xr-tabs [role=tab]:hover{background:var(--sand)}
-.xr-tabs [role=tab][aria-selected="true"]{background:var(--ink);color:#fff}
+.xr-tabs [role=tab][aria-selected="true"]{background:var(--cabernet);color:#fff}
 .xr-panel{padding:18px 0 4px;animation:xr-in .35s var(--ease)}
 .xr-panel:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:12px}
 @keyframes xr-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -41,7 +41,7 @@
 .xr-chart .pt.cut{fill:var(--gold)}.xr-chart .pt.sold{fill:var(--forest)}
 .xr-key{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
 .xr-key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
-.xr-key .k1{background:var(--ink)}.xr-key .k2{background:var(--gold)}.xr-key .k3{background:var(--forest)}
+.xr-key .k1{background:var(--cabernet)}.xr-key .k2{background:var(--gold)}.xr-key .k3{background:var(--forest)}
 .xr-table td,.xr-table th{white-space:nowrap}
 .xr-table tr.is-this td{font-weight:700;background:var(--cream)}
 .xr-table a{text-decoration:underline}
