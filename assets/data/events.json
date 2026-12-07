@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-12-06",
-   "2027-05-05"
+   "2026-12-07",
+   "2027-05-06"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,9 +46,9 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-12-06T18:21:45Z",
+  "updated": "2026-12-07T23:26:19Z",
   "feeds": {
-   "curated": 37,
+   "curated": 36,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
@@ -118,28 +118,6 @@
    "dates_approximate": false,
    "date_text": "Open Wednesday–Sunday year-round",
    "recurring": "Wed–Sun",
-   "feed": "curated"
-  },
-  {
-   "id": "messiah-2026",
-   "title": "Charlotte Symphony: Handel's Messiah",
-   "category": "holiday",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "time": "Dec 4–5 7:30 PM; Dec 6 3:00 PM",
-   "venue": "Knight Theater",
-   "address": "430 S Tryon St, Charlotte, NC 28202",
-   "lat": 35.224903,
-   "lng": -80.847872,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://www.charlottesymphony.org/whats-on",
-   "source_name": "Charlotte Symphony",
-   "verified_on": "2026-10-28",
-   "description": "Seasonal choral-orchestral performance.",
-   "dates_approximate": false,
-   "date_text": null,
-   "recurring": null,
    "feed": "curated"
   },
   {
