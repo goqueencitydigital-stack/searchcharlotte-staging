@@ -5,7 +5,7 @@
 const SC=window.SC; if(!SC||SC.agentConnect) return; const {$,$$,esc,track}=SC;
 
 /* ---------- Team (from SearchCharlotte.com team roster; photos supplied by client) ---------- */
-SC.OFFICE={name:'SearchCharlotte, Berkshire Hathaway HomeServices Carolinas Realty',addr:'6801 Morrison Blvd, Suite 101, Charlotte, NC 28211',
+SC.OFFICE={name:'SearchCharlotte, Berkshire Hathaway HomeServices Carolinas Realty',addr:'6801 Carnegie Blvd, Suite 101, Charlotte, NC 28211',
   phone:'704-458-1843',tel:'+17044581843',lat:35.15199,lng:-80.82601,
   geoSource:{name:'U.S. Census Bureau Geocoder (address-range match)',url:'https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6801+Morrison+Blvd,+Charlotte,+NC+28211&benchmark=Public_AR_Current&format=json',retrieved:'2026-10-28'}};
 SC.TEAM=[
