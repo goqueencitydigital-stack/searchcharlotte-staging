@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-12-10",
-   "2027-05-09"
+   "2026-12-11",
+   "2027-05-10"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,9 +46,9 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-12-11T02:57:06Z",
+  "updated": "2026-12-12T02:57:07Z",
   "feeds": {
-   "curated": 36,
+   "curated": 35,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
@@ -337,28 +337,6 @@
    "description": "Exhibition on view now through Jan 22, 2027.",
    "dates_approximate": false,
    "date_text": "On view now through January 22, 2027",
-   "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "mcadenville-yule-log-2026",
-   "title": "McAdenville Yule Log Parade",
-   "category": "holiday",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "Singing begins 5:30 PM",
-   "venue": "Downtown McAdenville",
-   "address": "Main St, McAdenville, NC 28101",
-   "lat": 35.258782,
-   "lng": -81.077188,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://townofmcadenville.org/visitors/christmas-town-usa/",
-   "source_name": "Town of McAdenville",
-   "verified_on": "2026-10-28",
-   "description": "Traditional Yule Log procession near 100 Main St.",
-   "dates_approximate": false,
-   "date_text": null,
    "recurring": null,
    "feed": "curated"
   },
