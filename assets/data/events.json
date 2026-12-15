@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-12-13",
-   "2027-05-12"
+   "2026-12-15",
+   "2027-05-14"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,9 +46,9 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-12-14T01:26:30Z",
+  "updated": "2026-12-15T07:09:44Z",
   "feeds": {
-   "curated": 34,
+   "curated": 32,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
@@ -118,28 +118,6 @@
    "dates_approximate": false,
    "date_text": "Open Wednesday–Sunday year-round",
    "recurring": "Wed–Sun",
-   "feed": "curated"
-  },
-  {
-   "id": "cirque-de-noel-2026",
-   "title": "Charlotte Symphony: Cirque de Noël",
-   "category": "holiday",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "time": "Dec 11 7:30 PM; Dec 12 3:00 & 7:30 PM; Dec 13 3:00 PM",
-   "venue": "Knight Theater",
-   "address": "430 S Tryon St, Charlotte, NC 28202",
-   "lat": 35.224903,
-   "lng": -80.847872,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://www.charlottesymphony.org/whats-on",
-   "source_name": "Charlotte Symphony",
-   "verified_on": "2026-10-28",
-   "description": "Holiday orchestra program with circus performers.",
-   "dates_approximate": false,
-   "date_text": null,
-   "recurring": null,
    "feed": "curated"
   },
   {
@@ -359,28 +337,6 @@
    "description": "Exhibition on view now through Jan 22, 2027.",
    "dates_approximate": false,
    "date_text": "On view now through January 22, 2027",
-   "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "panthers-2026-12-13",
-   "title": "Carolina Panthers vs. New Orleans Saints",
-   "category": "sports",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "1:00 PM ET (kickoff times subject to NFL changes)",
-   "venue": "Bank of America Stadium",
-   "address": "800 S Mint St, Charlotte, NC 28202",
-   "lat": 35.225774,
-   "lng": -80.852828,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://www.panthers.com/schedule/2026/",
-   "source_name": "Carolina Panthers",
-   "verified_on": "2026-10-28",
-   "description": "NFL home game.",
-   "dates_approximate": false,
-   "date_text": null,
    "recurring": null,
    "feed": "curated"
   },
