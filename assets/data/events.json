@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-12-21",
-   "2027-05-20"
+   "2026-12-22",
+   "2027-05-21"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,7 +46,7 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-12-21T19:35:50Z",
+  "updated": "2026-12-22T17:17:57Z",
   "feeds": {
    "curated": 28,
    "ticketmaster": 0
