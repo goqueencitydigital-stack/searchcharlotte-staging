@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-12-22",
-   "2027-05-21"
+   "2026-12-23",
+   "2027-05-22"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,9 +46,9 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-12-22T17:17:57Z",
+  "updated": "2026-12-23T16:55:26Z",
   "feeds": {
-   "curated": 28,
+   "curated": 27,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
@@ -337,28 +337,6 @@
    "description": "Exhibition on view now through Jan 22, 2027.",
    "dates_approximate": false,
    "date_text": "On view now through January 22, 2027",
-   "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "mfm-christmas-2026",
-   "title": "Matthews Pre-Christmas Market",
-   "category": "markets",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "time": "Tuesday 4–6 PM",
-   "venue": "Matthews Community Farmers Market",
-   "address": "188 N Trade St, Matthews, NC 28105",
-   "lat": 35.116049,
-   "lng": -80.721763,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://www.matthewsfarmersmarket.com/",
-   "source_name": "Matthews Community Farmers Market",
-   "verified_on": "2026-10-28",
-   "description": "Special Tuesday market before Christmas.",
-   "dates_approximate": false,
-   "date_text": null,
    "recurring": null,
    "feed": "curated"
   },
