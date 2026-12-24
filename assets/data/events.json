@@ -2,8 +2,8 @@
  "meta": {
   "title": "Charlotte events & concerts",
   "window": [
-   "2026-12-23",
-   "2027-05-22"
+   "2026-12-24",
+   "2027-05-23"
   ],
   "retrieved": "2026-10-28",
   "categories": {
@@ -46,9 +46,9 @@
    "date_text": "string|null",
    "recurring": "string|null"
   },
-  "updated": "2026-12-23T16:55:26Z",
+  "updated": "2026-12-24T16:54:45Z",
   "feeds": {
-   "curated": 27,
+   "curated": 26,
    "ticketmaster": 0
   },
   "feed_status": "curated_only"
@@ -71,28 +71,6 @@
    "source_name": "Mint Museum",
    "verified_on": "2026-10-28",
    "description": "Exhibition at Mint Museum Randolph.",
-   "dates_approximate": false,
-   "date_text": null,
-   "recurring": null,
-   "feed": "curated"
-  },
-  {
-   "id": "nutcracker-2026",
-   "title": "Charlotte Ballet: Nutcracker",
-   "category": "theater",
-   "start": "2026-12-04",
-   "end": "2026-12-23",
-   "time": "Multiple evening and matinee performances",
-   "venue": "Belk Theater, Blumenthal Arts Center",
-   "address": "130 N Tryon St, Charlotte, NC 28202",
-   "lat": 35.227394,
-   "lng": -80.841652,
-   "coord_source": "OpenStreetMap (Nominatim lookup of venue), retrieved 2026-10-28",
-   "coord_precision": "venue",
-   "url": "https://www.blumenthalarts.org/events/detail/nutcracker-1",
-   "source_name": "Blumenthal Arts",
-   "verified_on": "2026-10-28",
-   "description": "Charlotte Ballet's holiday production.",
    "dates_approximate": false,
    "date_text": null,
    "recurring": null,
